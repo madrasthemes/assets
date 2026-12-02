@@ -17,14 +17,14 @@
  7. WordPress will then import each of the posts, pages, comments, categories, etc.
     contained in this file into your site.
 -->
-<!-- generator="WordPress/7.1.3" created="2026-11-27 12:47" -->
-<!-- Voire demo content for One Click Demo Import, built by pnpm demo:ocdi from fix/ocdi-placeholders-on-cdn 8ceabe2 with uncommitted changes. Every image links one of the live demo's photographs on the CDN: the products', the posts' and the product categories'. -->
+<!-- generator="WordPress/7.1.3" created="2026-12-02 05:43" -->
+<!-- Voire demo content for One Click Demo Import, built by pnpm demo:ocdi from cdn-pattern-images 9b83d01. Every image links one of the live demo's photographs on the CDN: the products', the posts' and the product categories'. -->
 <rss version="2.0" xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:wfw="http://wellformedweb.org/CommentAPI/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:wp="http://wordpress.org/export/1.2/">
   <channel>
 <title>Voiré</title>
 <link>https://voire.madrasthemes.com</link>
 <description/>
-<pubDate>Fri, 27 Nov 2026 12:47:52 +0000</pubDate>
+<pubDate>Wed, 02 Dec 2026 05:43:14 +0000</pubDate>
 <language>en-US</language>
 <wp:wxr_version>1.2</wp:wxr_version>
 <wp:base_site_url>https://voire.madrasthemes.com</wp:base_site_url>
