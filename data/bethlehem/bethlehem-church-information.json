@@ -1,0 +1,67 @@
+{
+	"address": {
+		"street": "901 South Ripple Creek Drive",
+		"city": "Houston",
+		"region": "TX",
+		"postal_code": "77057",
+		"country": "United States"
+	},
+	"phone": {
+		"label": "(713) 555-1234",
+		"href": "+17135551234"
+	},
+	"general_email": "hello@bethlehemchurch.example",
+	"service_length": "About 60–75 minutes",
+	"directions_url": "",
+	"map_url": "",
+	"service_times": [
+		{
+			"day": "Sunday",
+			"display_day": "Sundays",
+			"label": "Sunday Gatherings",
+			"times": [
+				"9:00 AM",
+				"11:00 AM"
+			]
+		}
+	],
+	"office_hours": [
+		{
+			"days": "Monday – Thursday",
+			"hours": "9:00 AM – 4:00 PM"
+		}
+	],
+	"social_profiles": [
+		{
+			"service": "instagram",
+			"url": "https://instagram.com"
+		},
+		{
+			"service": "youtube",
+			"url": "https://youtube.com"
+		},
+		{
+			"service": "facebook",
+			"url": "https://facebook.com"
+		}
+	],
+	"arrival": {
+		"parking_summary": "Free parking in the main lot off Ripple Creek Drive. Volunteers will point you to a space.",
+		"parking_address": "",
+		"overflow_parking": "Overflow parking opens at the north lot on busier Sundays.",
+		"accessible_parking": "Accessible spaces sit closest to the main entrance.",
+		"drop_off_location": "A covered drop-off is at the main entrance.",
+		"main_entrance": "Enter through the glass doors facing the main lot. Greeters are there before every gathering.",
+		"public_transport": "",
+		"bike_parking": "",
+		"greeters": true,
+		"coffee": true
+	},
+	"accessibility": {
+		"step_free_entrance": "Step-free entrance at the main doors.",
+		"accessible_parking": "Accessible parking near the entrance.",
+		"hearing_assistance": "",
+		"accessible_restrooms": "Accessible restrooms on the main floor.",
+		"sensory": ""
+	}
+}

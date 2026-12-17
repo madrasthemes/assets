@@ -1,0 +1,221 @@
+{
+	"version": 1,
+	"forms": {
+		"give": {
+			"title": "General Fund",
+			"goal_type": null,
+			"goal": null,
+			"levels": [
+				25,
+				50,
+				100,
+				250
+			]
+		},
+		"community-hall-kitchen": {
+			"title": "Community Hall Kitchen",
+			"goal_type": "amount",
+			"goal": 25000,
+			"levels": [
+				25,
+				50,
+				100,
+				250
+			]
+		},
+		"winter-coat-drive": {
+			"title": "Winter Coat Drive",
+			"goal_type": "amount",
+			"goal": 12000,
+			"levels": [
+				25,
+				50,
+				100,
+				250
+			]
+		},
+		"sanctuary-roof-repair": {
+			"title": "Sanctuary Roof Repair",
+			"goal_type": "amount",
+			"goal": 48000,
+			"levels": [
+				50,
+				100,
+				250,
+				500
+			]
+		},
+		"books-for-local-classrooms": {
+			"title": "Books for Local Classrooms",
+			"goal_type": "amount",
+			"goal": 6000,
+			"levels": [
+				10,
+				20,
+				40
+			]
+		},
+		"clean-water-partnership": {
+			"title": "Clean Water Partnership",
+			"goal_type": "amount",
+			"goal": 15000,
+			"levels": [
+				25,
+				50,
+				100,
+				250,
+				500
+			]
+		},
+		"neighbors-in-need": {
+			"title": "Neighbors in Need",
+			"goal_type": null,
+			"goal": null,
+			"levels": [
+				15,
+				30,
+				60,
+				120
+			]
+		},
+		"family-food-boxes": {
+			"title": "Family Food Boxes",
+			"goal_type": "amount",
+			"goal": 20000,
+			"levels": [
+				20,
+				40,
+				80,
+				160
+			]
+		},
+		"childcare-for-english-classes": {
+			"title": "Childcare for English Classes",
+			"goal_type": "amount",
+			"goal": 8000,
+			"levels": [
+				20,
+				40,
+				80
+			]
+		},
+		"student-serve-week": {
+			"title": "Student Serve Week",
+			"goal_type": "amount",
+			"goal": 14000,
+			"levels": [
+				25,
+				50,
+				100,
+				200
+			]
+		},
+		"welcome-home-kits": {
+			"title": "Welcome Home Kits",
+			"goal_type": "donors",
+			"goal": 150,
+			"levels": [
+				35,
+				70,
+				140
+			]
+		},
+		"storm-cleanup-kits": {
+			"title": "Storm Cleanup Kits",
+			"goal_type": "amount",
+			"goal": 10000,
+			"levels": [
+				25,
+				50,
+				100,
+				250
+			]
+		},
+		"family-housing-support": {
+			"title": "Family Housing Support",
+			"goal_type": "amount",
+			"goal": 25000,
+			"levels": [
+				50,
+				100,
+				250
+			]
+		},
+		"backpacks-for-partner-schools": {
+			"title": "Backpacks for Partner Schools",
+			"goal_type": "donations",
+			"goal": 250,
+			"levels": [
+				25,
+				50,
+				75,
+				100
+			]
+		},
+		"sanctuary-piano": {
+			"title": "A Piano for the Sanctuary",
+			"goal_type": "amount",
+			"goal": 18000,
+			"levels": [
+				50,
+				100,
+				250,
+				500
+			]
+		},
+		"community-space-project": {
+			"title": "Community Space Project",
+			"goal_type": "amount",
+			"goal": 60000,
+			"levels": [
+				50,
+				100,
+				250,
+				500
+			]
+		},
+		"accessible-entrance": {
+			"title": "An Accessible Front Entrance",
+			"goal_type": "amount",
+			"goal": 32000,
+			"levels": [
+				50,
+				100,
+				250,
+				500
+			]
+		},
+		"neighborhood-reading-camp": {
+			"title": "Neighborhood Reading Camp",
+			"goal_type": "amount",
+			"goal": 7500,
+			"levels": [
+				20,
+				40,
+				80,
+				150
+			]
+		},
+		"winter-storm-relief": {
+			"title": "Winter Storm Relief",
+			"goal_type": "amount",
+			"goal": 12000,
+			"levels": [
+				25,
+				50,
+				100
+			]
+		},
+		"partner-church-building-team": {
+			"title": "Partner Church Building Team",
+			"goal_type": "amount",
+			"goal": 16000,
+			"levels": [
+				25,
+				50,
+				100,
+				250
+			]
+		}
+	}
+}
